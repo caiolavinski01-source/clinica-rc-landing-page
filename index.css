@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #FBF6F1;
+  color: #3A2E27;
+  font-family: "Manrope", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: #C6A17C;
+  color: #FBF6F1;
+}
+
+.font-display {
+  font-family: "Fraunces", serif;
+}
+
+/* Signature arch motif, echoing the real clinic's arch-shaped wall accent */
+.arch-frame {
+  border-radius: 240px 240px 8px 8px;
+  overflow: hidden;
+}
+
+.arch-frame-top {
+  border-radius: 240px 240px 0 0;
+  overflow: hidden;
+}
+
+.divider-arch {
+  width: 44px;
+  height: 22px;
+  border: 1.5px solid #AE8A54;
+  border-bottom: none;
+  border-radius: 44px 44px 0 0;
+}
+
+:focus-visible {
+  outline: 2px solid #AE8A54;
+  outline-offset: 3px;
+}
